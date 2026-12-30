@@ -1,22 +1,29 @@
-# Horus Hands | H2C 𓂀
+# Horus Hands (H2C) 𓂀
 
-**History. Heritage. Civilization. Culture.**
+**History • Heritage • Civilization • Culture**
 
-We document Egyptian history and heritage with sources, and correct common misconceptions about Egyptian civilization. Facts before fiction.
+**Beyond Narratives. Beyond Borders. Beyond Forgotten History.**
+
+Horus Hands is a global history, heritage and photography project under H2C. It began in Egypt, and its work covers every country.
+
+## Two branches
+
+- **Horus Hands History** — researched, sourced history from Egypt and from every other country, challenging distortion and unsupported claims wherever they come from, and giving forgotten history its place.
+- **Horus Hands Photography** — architecture, heritage and everyday life, documented with photographers and local contributors in each country.
+
+The mission is global, not Egypt-only. The first country archive opens on 1 January 2027.
+
+Our standard: every image and fact names its country, civilization and source. Facts before fiction.
 
 ## Find us
 
-- Website: https://horushands2025.wixsite.com/my-site-1
-- Android app: https://github.com/Horus-Hands-h2c/horus-hands-app/releases/latest
-- Instagram: [@horus_hands](https://www.instagram.com/horus_hands) and [@h2c._.official](https://www.instagram.com/h2c._.official)
+- Website: [English](https://horus-hands-h2c.github.io/) · [العربية](https://horus-hands-h2c.github.io/ar.html)
+- Instagram: [@horus_hands](https://www.instagram.com/horus_hands) · [@h2c._.official](https://www.instagram.com/h2c._.official)
 - TikTok: [@horus.hands](https://www.tiktok.com/@horus.hands)
-
-## What we do
-
-- **History:** articles on Egypt and other civilizations, written with sources.
-- **Photography:** heritage and architecture documented through our own lens.
-- **Community:** readers and photographers share articles and photos on the website.
+- YouTube: [@Horushands1524](https://www.youtube.com/@Horushands1524)
+- LinkedIn: [Horus Hands H2C](https://www.linkedin.com/in/horushands)
 
 ## Repositories
 
-- [horus-hands-app](https://github.com/Horus-Hands-h2c/horus-hands-app): the Android app and install guide.
+- [seshat](https://github.com/Horus-Hands-h2c/seshat) — a small programming language with a bytecode compiler and a stack virtual machine.
+- [cartouche](https://github.com/Horus-Hands-h2c/cartouche) — write a name in Egyptian hieroglyphs, the way museum activity sheets do.
